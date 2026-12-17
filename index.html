@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="修仙开店模拟器攻略与图鉴。查店铺、炼丹、种田、传送阵和跑商。">
+  <title>修仙开店模拟器 · Wiki</title>
+  <link rel="stylesheet" href="css/wiki.css">
+  <link rel="icon" href="img/icons/jade_slip.png" type="image/png">
+  <script src="data/wiki-data.js" defer></script>
+  <script src="data/alchemy-data.js" defer></script>
+  <script src="js/alchemy-sim.js" defer></script>
+  <script src="js/alchemy-tool.js" defer></script>
+  <script src="js/wiki.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="sidebar" aria-expanded="false">
+        <span class="menu-bars" aria-hidden="true"></span>目录
+      </button>
+      <a class="brand" href="#/home">
+        <span class="seal" aria-hidden="true">修仙</span>
+        <span>修仙开店模拟器<small>攻略与图鉴</small></span>
+      </a>
+      <div class="search" id="search">
+        <label class="sr-only" for="search-input">搜索全站</label>
+        <span class="magnifier" aria-hidden="true"></span>
+        <input id="search-input" type="search" placeholder="搜名称、别名或描述" autocomplete="off" aria-controls="search-results" aria-describedby="search-status">
+        <kbd aria-hidden="true">/</kbd>
+        <div class="search-results" id="search-results" hidden>
+          <p id="search-status" role="status"></p>
+          <ul id="search-links"></ul>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="目录">
+      <nav id="nav" aria-label="Wiki 目录"></nav>
+    </aside>
+    <main id="main" tabindex="-1">
+      <noscript><p>查看攻略、图鉴和炼丹工具需要启用浏览器的 JavaScript。</p></noscript>
+    </main>
+  </div>
+</body>
+</html>
