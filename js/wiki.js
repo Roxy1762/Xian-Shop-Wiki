@@ -220,7 +220,7 @@ function home() {
   main.innerHTML = `
     <section class="hero">
       <div class="hero-copy">
-        <h1>修仙开店<br>模拟器 Wiki</h1>
+        <h1>修仙沙盒<br>Wiki</h1>
         <p>从凡人或练气起步，练功法、学术法神通、斗法、闯险地、破境，一路能修到元婴。开店、行商、入宗门，是路上的几种活法。</p>
         <div class="hero-links">${Object.entries(data.home.actions).map(([href, label]) => link(href, label)).join("")}</div>
       </div>
@@ -415,7 +415,7 @@ function render({ focus = false } = {}) {
     title = "页面未找到";
     main.innerHTML = `<h1>${title}</h1><p>请从目录或全站搜索查找，或${link("#/home", "返回首页")}。</p>`;
   }
-  document.title = title ? `${title} · 修仙开店模拟器 Wiki` : "修仙开店模拟器 · Wiki";
+  document.title = title ? `${title} · 修仙沙盒 Wiki` : "修仙沙盒 · Wiki";
   nav.querySelectorAll("a").forEach(anchor => {
     if (anchor.hash === active) {
       anchor.setAttribute("aria-current", "page");
