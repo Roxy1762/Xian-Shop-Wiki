@@ -221,7 +221,7 @@ function home() {
     <section class="hero">
       <div class="hero-copy">
         <h1>修仙开店<br>模拟器 Wiki</h1>
-        <p>从街边地摊到七域商路。查开店、炼丹和远行攻略，或翻图鉴找药材、妖兽与丹方。</p>
+        <p>从凡人或练气起步，练功法、学术法神通、斗法、闯险地、破境，一路能修到元婴。开店、行商、入宗门，是路上的几种活法。</p>
         <div class="hero-links">${Object.entries(data.home.actions).map(([href, label]) => link(href, label)).join("")}</div>
       </div>
       <div class="hero-art" aria-hidden="true">
